@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מורה חכם | איך זה עובד?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo-link">
+            <img
+                    src="images/owl-logo.png"
+                    alt="לוגו מורה חכם"
+                    style="width: 54px; height: 54px; object-fit: contain; border-radius: 50%; flex-shrink: 0;"
+            />
+            <div class="logo-text-group">
+                <div class="logo-title"><span class="word-moreh">מורה</span> <span class="word-hacham">חכם</span></div>
+                <div class="logo-subtitle">כלי AI לבית הספר היסודי</div>
+            </div>
+        </a>
+
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">עמוד הבית</a></li>
+            <li><a href="why.html" class="nav-link">למה מורה חכם?</a></li>
+            <li><a href="tools.html" class="nav-link">ארגז הכלים</a></li>
+            <li><a href="how.html" class="nav-link active">איך זה עובד?</a></li>
+            <li><a href="contact.html" class="nav-link">צור קשר</a></li>
+            <li><a href="about.html" class="nav-link">אודות</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <div class="page-banner">
+        <div class="container">
+            <h1>איך זה עובד?</h1>
+            <p>תהליך פשוט ומהיר שמלווה אתכם משלב בחירת הכלי ועד לתוצר מוכן לכיתה.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- 4 חלקים לרוחב: 1. תמונה ביחס 1:1 בגודל המתאים | 2-4. המשבצות הממוספרות -->
+        <section class="how-four-grid">
+            <div class="how-step-box">
+                <div class="how-circle-num">1</div>
+                <h3>בוחרים כלי</h3>
+                <p>מבחן, עבודה, משחק לימודי, מצגת, סרטון למידה או אנימציה.</p>
+            </div>
+
+            <div class="how-step-box">
+                <div class="how-circle-num">2</div>
+                <h3>מזינים נושא וכיתה</h3>
+                <p>בוחרים שכבת גיל (א׳–ו׳) ומקלידים את נושא השיעור בעברית.</p>
+            </div>
+
+            <div class="how-step-box">
+                <div class="how-circle-num">3</div>
+                <h3>מקבלים תוצר מוכן</h3>
+                <p>מתאימים, מעתיקים או מקרינים ישירות לתלמידים בכיתה.</p>
+            </div>
+            <div class="how-square-media">
+            <img
+                    src="images/how-square.png"
+                    alt="איך זה עובד בסטודיו מורה חכם"
+                    class="how-square-img"
+            />
+        </div>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div><strong>מורה חכם</strong> – סטודיו לפיתוח הדרכה וכלי AI לבית הספר היסודי</div>
+            <div class="footer-nav">
+                <a href="index.html">עמוד הבית</a>
+                <a href="why.html">למה מורה חכם?</a>
+                <a href="tools.html">ארגז הכלים</a>
+                <a href="how.html">איך זה עובד?</a>
+                <a href="contact.html">צור קשר</a>
+                <a href="about.html">אודות</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 סטודיו "מורה חכם"</div>
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

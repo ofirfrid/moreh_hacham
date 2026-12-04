@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מורה חכם | ארגז הכלים</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo-link">
+            <img
+                    src="images/owl-logo.png"
+                    alt="לוגו מורה חכם"
+                    style="width: 54px; height: 54px; object-fit: contain; border-radius: 50%; flex-shrink: 0;"
+            />
+            <div class="logo-text-group">
+                <div class="logo-title"><span class="word-moreh">מורה</span> <span class="word-hacham">חכם</span></div>
+                <div class="logo-subtitle">כלי AI לבית הספר היסודי</div>
+            </div>
+        </a>
+
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">עמוד הבית</a></li>
+            <li><a href="why.html" class="nav-link">למה מורה חכם?</a></li>
+            <li><a href="tools.html" class="nav-link active">ארגז הכלים</a></li>
+            <li><a href="how.html" class="nav-link">איך זה עובד?</a></li>
+            <li><a href="contact.html" class="nav-link">צור קשר</a></li>
+            <li><a href="about.html" class="nav-link">אודות</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <div class="page-banner">
+        <div class="container">
+            <h1>ארגז הכלים של הסטודיו</h1>
+            <p>מבחנים, עבודות, משחקים לימודיים, מצגות לכיתה, סרטוני למידה ואנימציות.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- חלק ראשון: סינון וכרטיסי הכלים -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTools('all', this)">הכל</button>
+            <button class="filter-btn" onclick="filterTools('assessment', this)">מבחנים ועבודות</button>
+            <button class="filter-btn" onclick="filterTools('games', this)">משחקים לימודיים</button>
+            <button class="filter-btn" onclick="filterTools('visual', this)">מצגות, סרטונים ואנימציות</button>
+        </div>
+
+        <div class="tools-grid">
+            <div class="tool-card" data-category="assessment">
+                <div>
+                    <div class="tool-top">
+                        <div class="tool-emoji">
+                            <img src="images/tool-exam.png" alt="מחולל מבחנים ודפי עבודה" class="tool-icon-img" />
+                        </div>
+                        <span class="tool-tag">מבחנים ועבודות</span>
+                    </div>
+                    <h3>מחולל מבחנים ודפי עבודה</h3>
+                    <p>יצירת מבחנים, דפי תרגול ועבודות כיתה מותאמות גיל.</p>
+                </div>
+                <button class="btn btn-outline" onclick="setSimulatorPreset('מבחן', 'כיתה ד׳', 'מחזור המים בטבע')">נסו כלי זה ←</button>
+            </div>
+
+            <div class="tool-card" data-category="games">
+                <div>
+                    <div class="tool-top">
+                        <div class="tool-emoji">
+                            <img src="images/tool-game.png" alt="מחולל משחקים לימודיים" class="tool-icon-img" />
+                        </div>
+                        <span class="tool-tag">משחקים לימודיים</span>
+                    </div>
+                    <h3>מחולל משחקים לימודיים</h3>
+                    <p>משחקי טריוויה, זיכרון ואתגרים אינטראקטיביים לכיתה.</p>
+                </div>
+                <button class="btn btn-outline" onclick="setSimulatorPreset('משחק לימודי', 'כיתה ה׳', 'שברים פשוטים')">נסו כלי זה ←</button>
+            </div>
+
+            <div class="tool-card" data-category="visual">
+                <div>
+                    <div class="tool-top">
+                        <div class="tool-emoji">
+                            <img src="images/tool-presentation.png" alt="מצגות להעברה בכיתה" class="tool-icon-img" />
+                        </div>
+                        <span class="tool-tag">מצגות לכיתה</span>
+                    </div>
+                    <h3>מצגות להעברה בכיתה</h3>
+                    <p>מבנה שקופיות ברור ומסקרן להקרנה על הלוח החכם.</p>
+                </div>
+                <button class="btn btn-outline" onclick="setSimulatorPreset('מצגת לכיתה', 'כיתה ג׳', 'מערכת השמש')">נסו כלי זה ←</button>
+            </div>
+
+            <div class="tool-card" data-category="visual">
+                <div>
+                    <div class="tool-top">
+                        <div class="tool-emoji">
+                            <img src="images/tool-video.png" alt="סרטוני למידה ואנימציות" class="tool-icon-img" />
+                        </div>
+                        <span class="tool-tag">סרטוני למידה</span>
+                    </div>
+                    <h3>סרטוני למידה ואנימציות</h3>
+                    <p>תסריטים והמחשות ויזואליות קצרות להעשרת הלימודים.</p>
+                </div>
+                <button class="btn btn-outline" onclick="setSimulatorPreset('סרטון למידה', 'כיתה ב׳', 'עונות השנה')">נסו כלי זה ←</button>
+            </div>
+        </div>
+
+        <!-- תמונה ריבועית ממורכזת בין החלק הראשון לחלק השני -->
+        <div class="tools-mid-square-wrap">
+            <img
+                    src="images/tools-center-square.png"
+                    alt="המחשה חזותית לארגז הכלים של מורה חכם"
+                    class="tools-mid-square-img"
+            />
+        </div>
+
+        <!-- חלק שני: מחולל תוצרים אינטראקטיבי בגוונים כהים וניגודיות לבנה -->
+        <div class="simulator-box simulator-box--dark" id="aiSimulator">
+            <div class="sim-header">
+                <h2>מחולל תוצרים אינטראקטיבי</h2>
+            </div>
+
+            <div class="sim-controls">
+                <div class="form-group">
+                    <label for="simTool">סוג כלי</label>
+                    <select id="simTool" class="form-control">
+                        <option value="מבחן">מבחן / עבודה</option>
+                        <option value="משחק לימודי">משחק לימודי</option>
+                        <option value="מצגת לכיתה">מצגת לכיתה</option>
+                        <option value="סרטון למידה">סרטון למידה</option>
+                        <option value="אנימציה חינוכית">אנימציה חינוכית</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="simGrade">כיתה</label>
+                    <select id="simGrade" class="form-control">
+                        <option value="כיתה א׳">כיתה א׳</option>
+                        <option value="כיתה ב׳">כיתה ב׳</option>
+                        <option value="כיתה ג׳">כיתה ג׳</option>
+                        <option value="כיתה ד׳" selected>כיתה ד׳</option>
+                        <option value="כיתה ה׳">כיתה ה׳</option>
+                        <option value="כיתה ו׳">כיתה ו׳</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="simTopic">נושא</label>
+                    <input type="text" id="simTopic" class="form-control" value="מחזור המים בטבע" />
+                </div>
+
+                <button class="btn btn-primary" onclick="generateLessonAsset()">צור תוצר</button>
+            </div>
+
+            <div class="sim-output">
+                <div class="sim-result-header">
+                    <strong id="simResultTitle"></strong>
+                    <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="copyGeneratedText()">העתק</button>
+                </div>
+                <div class="sim-result-body" id="simResultBody"></div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div><strong>מורה חכם</strong> – סטודיו לפיתוח הדרכה וכלי AI לבית הספר היסודי</div>
+            <div class="footer-nav">
+                <a href="index.html">עמוד הבית</a>
+                <a href="why.html">למה מורה חכם?</a>
+                <a href="tools.html">ארגז הכלים</a>
+                <a href="how.html">איך זה עובד?</a>
+                <a href="contact.html">צור קשר</a>
+                <a href="about.html">אודות</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 סטודיו "מורה חכם"</div>
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

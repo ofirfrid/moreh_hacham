@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מורה חכם | פרופיל אישי</title>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+</head>
+<body>
+<header>
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo-link">
+            <img
+                    src="images/owl-logo.png"
+                    alt="לוגו מורה חכם"
+                    style="width: 54px; height: 54px; object-fit: contain; border-radius: 50%; flex-shrink: 0;"
+            />
+            <div class="logo-text-group">
+                <div class="logo-title"><span class="word-moreh">מורה</span> <span class="word-hacham">חכם</span></div>
+                <div class="logo-subtitle">כלי AI לבית הספר היסודי</div>
+            </div>
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">עמוד הבית</a></li>
+            <li><a href="why.html" class="nav-link">למה מורה חכם?</a></li>
+            <li><a href="tools.html" class="nav-link">ארגז הכלים</a></li>
+            <li><a href="how.html" class="nav-link">איך זה עובד?</a></li>
+            <li><a href="contact.html" class="nav-link">צור קשר</a></li>
+            <li><a href="about.html" class="nav-link active">אודות</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div style="padding-top: 28px;">
+            <a href="about.html" class="btn btn-outline">→ חזרה לעמוד אודות והצוות</a>
+        </div>
+        <div id="memberProfileContainer"></div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div><strong>מורה חכם</strong> – סטודיו לפיתוח הדרכה וכלי AI לבית הספר היסודי</div>
+            <div class="footer-nav">
+                <a href="index.html">עמוד הבית</a>
+                <a href="why.html">למה מורה חכם?</a>
+                <a href="tools.html">ארגז הכלים</a>
+                <a href="how.html">איך זה עובד?</a>
+                <a href="contact.html">צור קשר</a>
+                <a href="about.html">אודות</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
